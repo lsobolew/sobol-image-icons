@@ -1,0 +1,22 @@
+{
+	"repo": "https://github.com/WordPress/agent-skills.git",
+	"ref": "trunk",
+	"commit": "e6d9f2b65f9d18c991c697423268418bf73cd498",
+	"committedAt": "2026-12-14T09:22:38+01:00",
+	"installedAt": "2026-12-21T13:36:41.941Z",
+	"targets": [
+		"codex",
+		"claude"
+	],
+	"skills": [
+		"wordpress-router",
+		"wp-project-triage",
+		"wp-plugin-development",
+		"wp-plugin-directory-guidelines",
+		"wp-block-development",
+		"wp-rest-api",
+		"wp-wpcli-and-ops",
+		"wp-phpstan",
+		"wp-performance"
+	]
+}
